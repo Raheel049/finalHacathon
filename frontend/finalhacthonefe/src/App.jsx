@@ -115,7 +115,7 @@ const App = () => {
         <Route path="/WardReceptionist/WardDashboard" element={<WardDashboard />}  />
         {/* <Route path="/WardReceptionist/AssignDoctor" element={<AssignDoctor />} /> */}
         <Route path="/WardReceptionist/WardAnalytics" element={<WardAnalytics />} />
-        <Route path="/WardReceptionist/SelectPatient" element={<SelectPatient />} />
+        <Route path="/WardReceptionist/selectPatient" element={<SelectPatient />} />
         <Route path="/WardReceptionist/patientForm" element={<UpadatePatientForm />} />
 
         </Route>
