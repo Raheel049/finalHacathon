@@ -40,7 +40,7 @@ import WardDashboard from "./pages/WardReception/WardDashboard";
 import WardLayout from "./components/WardLayout";
 // import AssignDoctor from "./pages/WardReception/AssignDoctor";
 import WardAnalytics from "./pages/WardReception/WardAnalytics";
-import SelectPatient from "./pages/WardReception/selectPatient";
+import SelectPatient from "./pages/WardReception/SelectPatient";
 import UpadatePatientForm from "./pages/WardReception/patientForm";
 import AddReceptionist from "./pages/Admin/AddReceptionist";
 
@@ -115,7 +115,7 @@ const App = () => {
         <Route path="/WardReceptionist/WardDashboard" element={<WardDashboard />}  />
         {/* <Route path="/WardReceptionist/AssignDoctor" element={<AssignDoctor />} /> */}
         <Route path="/WardReceptionist/WardAnalytics" element={<WardAnalytics />} />
-        <Route path="/WardReceptionist/selectPatient" element={<SelectPatient />} />
+        <Route path="/WardReceptionist/SelectPatient" element={<SelectPatient />} />
         <Route path="/WardReceptionist/patientForm" element={<UpadatePatientForm />} />
 
         </Route>
