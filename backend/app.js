@@ -27,7 +27,7 @@ app.use("/api/doctor", doctorRoute);
 app.use("/api/ward-reception",wardRecRoute)
 // app.use("/api/student",studentDashboardRoutes);
 
-app.post("/apitest", (request, response) => {
+app.get("/", (request, response) => {
      console.log("server running successfully");
     response.send("connected");
 })
