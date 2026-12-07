@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import toast from "react-hot-toast";
 import axiosInstance from "../../utils/axiosInstance";
 import { LuPencilLine, LuTrash2 } from "react-icons/lu";
-import styles from "./patientList.module.css";
+import styles from "./PatientList.module.css";
 
 const PatientList = () => {
   const [patients, setPatients] = useState([]);
