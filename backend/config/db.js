@@ -1,13 +1,30 @@
+// import mongoose from "mongoose";
+
+// export const dbConnect = () => {
+
+//     const URI = process.env.MONGODB_URI
+//     mongoose.connect(URI)
+
+//     .then(() => console.log("Database connected successfully"))
+
+//     .catch((error) => {
+//         console.log("error", error)
+//     })
+// }
+
 import mongoose from "mongoose";
 
-export const dbConnect = () => {
+let isConnected = false;
 
-    const URI = process.env.MONGODB_URI
-    mongoose.connect(URI)
+export const dbConnect = async () => {
+  if (isConnected) return;
 
-    .then(() => console.log("Database connected successfully"))
-
-    .catch((error) => {
-        console.log("error", error)
-    })
-}
+  try {
+    const db = await mongoose.connect(process.env.MONGO_URI);
+    isConnected = db.connections[0].readyState === 1;
+    console.log("MongoDB connected");
+  } catch (error) {
+    console.error("MongoDB connection error:", error);
+    throw error;
+  }
+};
