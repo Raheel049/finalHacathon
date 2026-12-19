@@ -15,7 +15,7 @@ const Login = () => {
     e.preventDefault();
     setLoading(true);
     try {
-      const URL = `${API}/api/auth/login`;
+      const URL = `${API}/auth/login`;
       const res = await axios.post(URL, { email, password });
 
       localStorage.setItem("token", res.data.token);

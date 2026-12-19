@@ -41,7 +41,7 @@ const OtpVerify = () => {
 
     setLoading(true);
     try {
-      const URL = `${API}/api/auth/verify`;
+      const URL = `${API}/auth/verify`;
       const body = {
         otp,
         email: location.state.email,

@@ -37,7 +37,7 @@ const SignUp = () => {
     setLoading(true);
 
     const userObj = { name, phoneNumber, email, password };
-    const URL = `${API}/api/auth/sign-up`;
+    const URL = `${API}/auth/sign-up`;
 
     try {
       const res = await axios.post(URL, userObj);

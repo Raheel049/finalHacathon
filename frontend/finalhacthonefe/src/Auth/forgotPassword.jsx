@@ -19,7 +19,7 @@ const ForgotPassword = () => {
 
     setLoading(true);
     try {
-      const URL = `${API}/api/auth/forgot-password`;
+      const URL = `${API}/auth/forgot-password`;
       const res = await axios.post(URL, { email });
 
       toast.success(res.data.message || "OTP sent to your email");

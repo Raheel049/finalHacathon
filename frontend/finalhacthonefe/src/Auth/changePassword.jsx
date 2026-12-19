@@ -31,7 +31,7 @@ const ChangePassword = () => {
 
     setLoading(true);
     try {
-      const URL = `${API}/api/auth/change-password`;
+      const URL = `${API}/auth/change-password`;
       const res = await axios.post(URL, { password, token });
       toast.success(res.data.message || "Password changed successfully!");
       
