@@ -27,7 +27,7 @@ const HomePage = () => {
             }
 
             try {
-                const res = await axiosInstance.get('/auth/me');
+                const res = await axiosInstance.get('api/auth/me');
                 const role = res.data.user.role;
                 console.log("role",res)
                 
